@@ -1,4 +1,4 @@
-<h2 align="left">Hi 👋! My name is Ilham Hatta Manggala and I'm a Informatics Engineering Student 🎓, from Tegal Regency 🌍</h2>
+<h2 align="left">Hi 👋! My name is Ilham Hatta Manggala and I'm a Full Stack Developer 💻, from Tegal Regency 🌍</h2>
 
 ###
 
@@ -29,11 +29,17 @@
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="30" alt="git logo"  />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg" height="30" alt="flask logo"  />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/flask/white" />
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg" height="30" alt="flask logo" />
+  </picture>
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="30" alt="mysql logo"  />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlalchemy/sqlalchemy-original.svg" height="30" alt="sqlalchemy logo"  />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/sqlalchemy/white" />
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlalchemy/sqlalchemy-original.svg" height="30" alt="sqlalchemy logo" />
+  </picture>
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="javascript logo"  />
 </div>
@@ -41,6 +47,9 @@
 ###
 
 <div align="left">
+  <a href="https://ilhamhattamanggala.my.id" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=Portfolio&logo=googlechrome&label=&color=24292F&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="portfolio logo" />
+  </a>
   <a href="https://www.instagram.com/runtahhhh__" target="_blank">
     <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="instagram logo"  />
   </a>
@@ -59,6 +68,9 @@
 
 <br clear="both">
 
-<img src="https://raw.githubusercontent.com/IlhamHattaManggala/IlhamHattaManggala/output/snake.svg" alt="Snake animation" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IlhamHattaManggala/IlhamHattaManggala/output/snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/IlhamHattaManggala/IlhamHattaManggala/output/snake.svg" alt="Snake animation" />
+</picture>
 
 ###
